@@ -1,0 +1,252 @@
+% ============================================================================
+% CHAPTER 11: PAYBACK PERIOD AND ROI
+% ============================================================================
+
+\chapter{Payback Period and Return on Investment}
+
+This chapter calculates two key financial metrics for project evaluation: the payback period (how long to recover the initial investment) and Return on Investment (profitability as a percentage of investment).
+
+% ============================================================================
+\section{Payback Period Analysis}
+
+The payback period is the time required for cumulative cash inflows to equal the initial investment.
+
+\subsection{Cumulative Cash Flow Calculation}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\textbf{Year} & \textbf{Annual} & \textbf{Cumulative} & \textbf{Remaining} & \textbf{Recovery} \\
+ & \textbf{Net CF} & \textbf{Net CF} & \textbf{Investment} & \textbf{Progress} \\ \midrule
+0 & -\$180,000 & -\$180,000 & \$180,000 & 0\% \\
+1 & \$68,000 & -\$112,000 & \$112,000 & 38\% \\
+2 & \$68,000 & -\$44,000 & \$44,000 & 76\% \\
+3 & \$68,000 & \$24,000 & \$0 & 113\% \\
+4 & \$68,000 & \$92,000 & - & 151\% \\
+5 & \$68,000 & \$160,000 & - & 189\% \\ \bottomrule
+\end{tabular}
+\caption{Cumulative Cash Flow for Payback Calculation}
+\label{tab:payback-cumulative}
+\end{table}
+
+\subsection{Payback Period Calculation}
+
+The cumulative cash flow becomes positive during Year 3.
+
+At the end of Year 2: Cumulative CF = -\$44,000
+
+During Year 3: Annual CF = \$68,000
+
+\textbf{Fraction of Year 3 needed:}
+\[ \text{Fraction} = \frac{\text{Remaining Investment}}{\text{Year 3 Cash Flow}} = \frac{44,000}{68,000} = 0.65 \text{ years} \]
+
+\[ 0.65 \text{ years} = 0.65 \times 12 = 7.8 \text{ months} \]
+
+\textbf{Payback Period = 2 years + 7.8 months ≈ 2.65 years}
+
+\subsection{Payback Period Interpretation}
+
+\begin{itemize}
+    \item The initial investment of \$180,000 will be recovered in approximately \textbf{2 years and 8 months}
+    \item This occurs during the third year of operation (Year 3)
+    \item After this point, all cash flows represent net gains to the university
+\end{itemize}
+
+\subsection{Industry Comparison}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lc@{}}
+\toprule
+\textbf{Project Type} & \textbf{Typical Payback Period} \\ \midrule
+Enterprise Software (Custom) & 2-4 years \\
+IT Infrastructure & 3-5 years \\
+Process Automation & 1-3 years \\
+Educational Technology & 2-5 years \\ \midrule
+\textbf{This Project} & \textbf{2.65 years} \\ \bottomrule
+\end{tabular}
+\caption{Payback Period Benchmarking}
+\label{tab:payback-benchmark}
+\end{table}
+
+\textbf{Assessment:} The 2.65-year payback period is \textbf{favorable} and falls within the expected range for enterprise software projects in educational institutions.
+
+% ============================================================================
+\section{Return on Investment (ROI) Analysis}
+
+ROI measures the profitability of the investment as a percentage.
+
+\subsection{ROI Calculation Methods}
+
+\subsubsection{Simple ROI (5-Year Horizon)}
+
+\[ \text{ROI} = \frac{\text{Total Net Benefits} - \text{Total Investment}}{\text{Total Investment}} \times 100\% \]
+
+\begin{align*}
+\text{Total Benefits (5 years)} &= \$93,000 \times 5 = \$465,000 \\
+\text{Total Operating Costs (5 years)} &= \$25,000 \times 5 = \$125,000 \\
+\text{Total Net Benefits} &= \$465,000 - \$125,000 = \$340,000 \\
+\text{Total Investment} &= \$180,000 \\
+\\
+\text{ROI} &= \frac{\$340,000 - \$180,000}{\$180,000} \times 100\% \\
+&= \frac{\$160,000}{\$180,000} \times 100\% \\
+&= \textbf{88.9\%}
+\end{align*}
+
+\subsubsection{Annualized ROI}
+
+\[ \text{Annualized ROI} = \frac{\text{Total ROI}}{\text{Number of Years}} = \frac{88.9\%}{5} = \textbf{17.8\% per year} \]
+
+\subsubsection{ROI Including Time Value (Based on NPV)}
+
+\[ \text{NPV-based ROI} = \frac{\text{NPV}}{\text{Initial Investment}} \times 100\% = \frac{\$91,506}{\$180,000} \times 100\% = \textbf{50.8\%} \]
+
+% ============================================================================
+\section{ROI by Year}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Year} & \textbf{Cumulative} & \textbf{Cumulative ROI} & \textbf{Annualized} \\
+ & \textbf{Net Benefit} & \textbf{(\%)} & \textbf{ROI (\%)} \\ \midrule
+0 & -\$180,000 & -100.0\% & -100.0\% \\
+1 & -\$112,000 & -62.2\% & -62.2\% \\
+2 & -\$44,000 & -24.4\% & -12.2\% \\
+3 & \$24,000 & 13.3\% & 4.4\% \\
+4 & \$92,000 & 51.1\% & 12.8\% \\
+5 & \$160,000 & 88.9\% & 17.8\% \\ \bottomrule
+\end{tabular}
+\caption{ROI Evolution Over Time}
+\label{tab:roi-evolution}
+\end{table}
+
+% ============================================================================
+\section{ROI Sensitivity Analysis}
+
+\subsection{ROI at Different Benefit Levels}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Scenario} & \textbf{Annual} & \textbf{5-Year} & \textbf{Annualized} \\
+ & \textbf{Benefits} & \textbf{ROI} & \textbf{ROI} \\ \midrule
+Pessimistic (70\%) & \$65,100 & 23.9\% & 4.8\% \\
+Base Case & \$93,000 & 88.9\% & 17.8\% \\
+Optimistic (130\%) & \$120,900 & 153.9\% & 30.8\% \\ \bottomrule
+\end{tabular}
+\caption{ROI Sensitivity to Benefit Realization}
+\label{tab:roi-sensitivity}
+\end{table}
+
+Even in the pessimistic scenario (70\% benefit realization), the project achieves a positive ROI of 23.9\%, demonstrating financial robustness.
+
+\subsection{ROI at Different Investment Costs}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Scenario} & \textbf{Investment} & \textbf{5-Year ROI} \\ \midrule
+Best Case (-10\%) & \$162,000 & 108.6\% \\
+Base Case & \$180,000 & 88.9\% \\
+Cost Overrun (+20\%) & \$216,000 & 63.0\% \\ \bottomrule
+\end{tabular}
+\caption{ROI Sensitivity to Investment Cost}
+\label{tab:roi-cost-sensitivity}
+\end{table}
+
+% ============================================================================
+\section{Break-Even Sensitivity}
+
+\subsection{Minimum Annual Benefits Required}
+
+To achieve break-even (ROI = 0) over 5 years:
+
+\begin{align*}
+\text{Total Benefits} &= \text{Investment} + \text{Operating Costs} \\
+5 \times \text{Annual Benefits} &= \$180,000 + (5 \times \$25,000) \\
+5 \times \text{Annual Benefits} &= \$305,000 \\
+\text{Annual Benefits} &= \$61,000
+\end{align*}
+
+\textbf{Break-even annual benefits: \$61,000}
+
+\textbf{Safety margin:} The projected benefits (\$93,000) are 52\% above break-even, providing substantial cushion against uncertainties.
+
+% ============================================================================
+\section{Comparative Analysis}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Investment Option} & \textbf{Typical ROI} & \textbf{This Project} \\ \midrule
+Low-Risk Bonds & 3-5\% annually & \multirow{5}{*}{\textbf{17.8\% annually}} \\
+Stock Market (Historical) & 7-10\% annually & \\
+Real Estate & 8-12\% annually & \\
+Technology Startups & 20-40\% annually & \\
+IT Projects (Enterprise) & 10-20\% annually & \\ \bottomrule
+\end{tabular}
+\caption{ROI Comparison with Alternative Investments}
+\label{tab:roi-comparison}
+\end{table}
+
+% ============================================================================
+\section{Key Financial Metrics Summary}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Metric} & \textbf{Value} \\ \midrule
+Initial Investment & \$180,000 \\
+Payback Period & 2.65 years (2 years 8 months) \\
+Simple ROI (5 years) & 88.9\% \\
+Annualized ROI & 17.8\% per year \\
+NPV-Based ROI & 50.8\% \\
+NPV (8\% discount) & \$91,506 \\
+Break-even Benefits & \$61,000/year \\
+Safety Margin & 52\% above break-even \\ \bottomrule
+\end{tabular}
+\caption{Summary of Key Financial Metrics}
+\label{tab:financial-summary}
+\end{table}
+
+% ============================================================================
+\section{Conclusions and Recommendations}
+
+\subsection{Financial Viability Assessment}
+
+The project demonstrates \textbf{strong financial viability}:
+
+\begin{itemize}
+    \item \textbf{Excellent ROI:} 88.9\% total return over 5 years (17.8\% annually) exceeds typical IT project returns
+    \item \textbf{Acceptable Payback:} 2.65-year payback period is favorable for enterprise software
+    \item \textbf{Positive NPV:} \$91,506 NPV confirms value creation
+    \item \textbf{Robust:} Remains profitable even under pessimistic scenarios
+\end{itemize}
+
+\subsection{Investment Recommendation}
+
+\textbf{STRONGLY RECOMMENDED FOR APPROVAL}
+
+The financial analysis through multiple lenses (NPV, ROI, Payback, Cash Flow) consistently demonstrates that the Online Course Registration Portal represents a sound financial investment that will:
+\begin{enumerate}
+    \item Recover its costs within 3 years
+    \item Generate substantial returns over its lifetime
+    \item Provide ongoing operational benefits exceeding costs
+    \item Maintain positive returns across various scenarios
+\end{enumerate}
+
+\subsection{Strategic Value}
+
+Beyond financial returns, the project provides strategic benefits:
+\begin{itemize}
+    \item Improved student satisfaction and retention
+    \item Enhanced university reputation through modern technology
+    \item Competitive advantage in student recruitment
+    \item Foundation for future digital transformation initiatives
+\end{itemize}

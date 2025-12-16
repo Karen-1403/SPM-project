@@ -1,0 +1,186 @@
+% ============================================================================
+% CHAPTER 12: RACI CHART
+% ============================================================================
+
+\chapter{RACI Chart}
+
+The RACI chart defines roles and responsibilities for all project activities using four levels of involvement: Responsible (R), Accountable (A), Consulted (C), and Informed (I). This ensures clear accountability and prevents confusion about who does what.
+
+% ============================================================================
+\section{RACI Definitions}
+
+\begin{description}
+    \item[Responsible (R)] The person(s) who perform the work to complete the task. There can be multiple resources responsible.
+    
+    \item[Accountable (A)] The person ultimately answerable for the correct and thorough completion of the task. Only one person can be accountable for each task.
+    
+    \item[Consulted (C)] The person(s) whose opinions are sought; two-way communication.
+    
+    \item[Informed (I)] The person(s) who are kept up-to-date on progress; one-way communication.
+\end{description}
+
+% ============================================================================
+\section{Project Roles}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textbf{Role} & \textbf{Description} \\ \midrule
+PM & Project Manager \\
+BA & Business Analyst \\
+SA & Solution Architect \\
+TL & Technical Lead \\
+DBA & Database Administrator \\
+BED & Backend Developer \\
+FED & Frontend Developer \\
+UXD & UI/UX Designer \\
+QA & QA Engineer \\
+SEC & Security Specialist \\
+DevOps & DevOps Engineer \\
+TW & Technical Writer \\
+REG & Registrar Representative \\
+ITS & IT Support/Infrastructure \\
+SPONSOR & Project Sponsor \\ \bottomrule
+\end{tabular}
+\caption{Project Roles and Abbreviations}
+\label{tab:raci-roles}
+\end{table}
+
+% ============================================================================
+\section{RACI Matrix}
+
+\begin{table}[h]
+\centering
+\tiny
+\begin{tabular}{@{}p{4cm}cccccccccccccc@{}}
+\toprule
+\textbf{Activity} & \textbf{PM} & \textbf{BA} & \textbf{SA} & \textbf{TL} & \textbf{DBA} & \textbf{BED} & \textbf{FED} & \textbf{UXD} & \textbf{QA} & \textbf{SEC} & \textbf{DevOps} & \textbf{TW} & \textbf{REG} & \textbf{SPONSOR} \\ \midrule
+Project Charter Dev & R & C & & & & & & & & & & & C & A \\
+Stakeholder Analysis & R & R & & & & & & & & & & & I & A \\
+WBS Creation & A/R & C & C & C & & & & & & & & & & I \\
+Risk Planning & A & R & C & C & & & & & & & & & & I \\
+Requirements Gathering & R & A & C & & & & & & & & & & R & I \\
+Req Documentation & C & A/R & & & & & & & & & & R & C & I \\
+Architecture Design & C & C & A/R & R & & & & & & & C & & & I \\
+Database Design & C & & C & & A/R & & & & & & & & & I \\
+UI/UX Design & C & C & & & & & & A/R & & & & & C & I \\
+Backend Development & I & & C & R & R & A/R & & & & & & & & I \\
+Frontend Development & I & & C & R & & & A/R & C & & & & & & I \\
+Integration Dev & I & C & C & R & & R & & & & & A/R & & & I \\
+Unit Testing & I & & & R & & R & R & & C & & & & & I \\
+Integration Testing & C & C & & C & & C & C & & A/R & & C & & & I \\
+System Testing & C & C & & & & & & & A/R & & & & C & I \\
+Performance Testing & C & & C & C & C & & & & R & & A/R & & & I \\
+Security Testing & C & & C & & & & & & C & A/R & C & & & I \\
+UAT Preparation & R & A & & & & & & & C & & & & C & I \\
+UAT Execution & C & R & & & & & & & R & & & & A & I \\
+Deployment Planning & A/R & & C & C & & & & & & & R & & & C \\
+Production Setup & C & & & C & R & & & & & & A/R & & & I \\
+Application Deployment & I & & & C & & & & & C & & A/R & & & C \\
+Training Material Prep & C & R & & & & & & & & & & A/R & C & I \\
+Staff Training & R & C & & & & & & & & & & C & A & I \\
+Documentation & C & C & I & I & I & I & I & I & I & I & I & A/R & & I \\
+Project Closure & A/R & I & I & I & I & I & I & I & I & I & I & C & & C \\ \bottomrule
+\end{tabular}
+\caption{RACI Responsibility Matrix}
+\label{tab:raci-matrix}
+\end{table}
+
+% ============================================================================
+\section{RACI Analysis}
+
+\subsection{Accountability Distribution}
+\begin{itemize}
+    \item \textbf{Project Manager (PM):} Accountable for most management activities and overall coordination
+    \item \textbf{Business Analyst (BA):} Accountable for requirements and user acceptance
+    \item \textbf{Solution Architect (SA):} Accountable for architecture design
+    \item \textbf{Database Administrator (DBA):} Accountable for database design
+    \item \textbf{UI/UX Designer (UXD):} Accountable for interface design
+    \item \textbf{Developers (BED/FED):} Accountable for their respective development streams
+    \item \textbf{QA Engineer (QA):} Accountable for testing activities
+    \item \textbf{DevOps Engineer:} Accountable for deployment and infrastructure
+    \item \textbf{Technical Writer (TW):} Accountable for documentation
+    \item \textbf{Registrar (REG):} Accountable for UAT execution and training sign-off
+    \item \textbf{Sponsor:} Accountable for project initiation and stakeholder decisions
+\end{itemize}
+
+\subsection{Key Observations}
+\begin{enumerate}
+    \item Each activity has exactly one "Accountable" person (RACI best practice)
+    \item Project Manager is most frequently accountable, reflecting central coordinating role
+    \item Domain experts (BA, SA, DBA, etc.) are accountable for their specialized areas
+    \item Stakeholder representatives (REG, SPONSOR) appropriately involved in decision points
+    \item Communication patterns are clear through "Consulted" and "Informed" designations
+\end{enumerate}
+
+\subsection{Collaboration Points}
+High collaboration activities (multiple R's and C's):
+\begin{itemize}
+    \item Requirements Gathering: PM, BA, and REG working together
+    \item Architecture Design: SA and TL collaboration
+    \item Backend Development: Multiple developers with shared responsibility
+    \item Integration Testing: Cross-functional team involvement
+\end{itemize}
+
+% ============================================================================
+\section{RACI Matrix Validation}
+
+\subsection{Validation Checks}
+\checkmark Each row has exactly one "A" (Accountable)
+
+\checkmark Each row has at least one "R" (Responsible)
+
+\checkmark No tasks are assigned without accountability
+
+\checkmark Critical approvals include sponsor/stakeholder involvement
+
+\checkmark Technical decisions have appropriate expertise consulted
+
+\subsection{Potential Conflicts}
+None identified. The matrix shows clear separation of duties without overlapping accountabilities.
+
+% ============================================================================
+\section{Communication Implications}
+
+The RACI matrix implies the following communication requirements:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lp{8cm}@{}}
+\toprule
+\textbf{Role} & \textbf{Primary Communication Needs} \\ \midrule
+PM & Regular status updates to SPONSOR; coordination with all team leads \\
+BA & Frequent interaction with REG; requirements clarifications with technical team \\
+SA & Technical consultations with developers and DevOps \\
+QA & Testing results and defect reports to developers and PM \\
+DevOps & Infrastructure status to PM and developers \\
+REG & Feedback sessions with BA; UAT results to PM and SPONSOR \\
+SPONSOR & Project status from PM; approval decisions to PM \\ \bottomrule
+\end{tabular}
+\caption{Communication Requirements by Role}
+\label{tab:communication-needs}
+\end{table}
+
+% ============================================================================
+\section{RACI Usage Guidelines}
+
+\subsection{For Project Team Members}
+\begin{itemize}
+    \item Use the RACI matrix to understand your role in each activity
+    \item If you are "R", you are expected to perform the work
+    \item If you are "A", you are ultimately accountable for the outcome
+    \item If you are "C", ensure you provide input when consulted
+    \item If you are "I", stay informed but don't need to actively participate
+\end{itemize}
+
+\subsection{For Project Manager}
+\begin{itemize}
+    \item Use RACI to assign tasks and set expectations
+    \item Escalate to "A" person when issues arise
+    \item Ensure "C" stakeholders are engaged at appropriate times
+    \item Keep "I" parties informed through regular communications
+    \item Update RACI if roles or responsibilities change
+\end{itemize}

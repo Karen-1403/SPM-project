@@ -1,0 +1,160 @@
+% ============================================================================
+% CHAPTER 8: PERT ANALYSIS
+% ============================================================================
+
+\chapter{PERT Time Estimates}
+
+This chapter applies the Program Evaluation and Review Technique (PERT) to estimate activity durations using three-point estimation. PERT accounts for uncertainty in time estimates by considering optimistic, most likely, and pessimistic scenarios.
+
+% ============================================================================
+\section{PERT Overview}
+
+PERT uses three time estimates for each activity:
+\begin{itemize}
+    \item \textbf{Optimistic Time (O):} Best-case scenario duration
+    \item \textbf{Most Likely Time (M):} Most probable duration
+    \item \textbf{Pessimistic Time (P):} Worst-case scenario duration
+\end{itemize}
+
+\subsection{PERT Formulas}
+
+\textbf{Expected Time (TE):}
+\[ TE = \frac{O + 4M + P}{6} \]
+
+\textbf{Standard Deviation (σ):}
+\[ \sigma = \frac{P - O}{6} \]
+
+\textbf{Variance (σ²):}
+\[ \sigma^2 = \left(\frac{P - O}{6}\right)^2 \]
+
+% ============================================================================
+\section{PERT Estimates for Project Activities}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Activity} & \textbf{O} & \textbf{M} & \textbf{P} & \textbf{TE} & \textbf{σ} & \textbf{σ²} \\
+\textbf{ID} & \textbf{(weeks)} & \textbf{(weeks)} & \textbf{(weeks)} & \textbf{(weeks)} & \textbf{(weeks)} & \textbf{(weeks²)} \\ \midrule
+A & 0.5 & 1.0 & 1.5 & 1.00 & 0.17 & 0.03 \\
+B & 0.5 & 1.0 & 2.0 & 1.08 & 0.25 & 0.06 \\
+C & 0.5 & 1.0 & 1.5 & 1.00 & 0.17 & 0.03 \\
+D & 0.5 & 1.0 & 2.0 & 1.08 & 0.25 & 0.06 \\
+E & 1.5 & 2.0 & 3.0 & 2.08 & 0.25 & 0.06 \\
+F & 0.5 & 1.0 & 2.0 & 1.08 & 0.25 & 0.06 \\
+G & 1.5 & 2.0 & 3.0 & 2.08 & 0.25 & 0.06 \\
+H & 1.0 & 1.5 & 2.5 & 1.58 & 0.25 & 0.06 \\
+I & 1.5 & 2.0 & 3.0 & 2.08 & 0.25 & 0.06 \\
+J & 5.0 & 6.0 & 8.0 & 6.17 & 0.50 & 0.25 \\
+K & 4.0 & 5.0 & 7.0 & 5.17 & 0.50 & 0.25 \\
+L & 1.5 & 2.0 & 3.0 & 2.08 & 0.25 & 0.06 \\
+M & 1.5 & 2.0 & 3.0 & 2.08 & 0.25 & 0.06 \\
+N & 1.5 & 2.0 & 3.0 & 2.08 & 0.25 & 0.06 \\
+O & 1.0 & 1.5 & 2.5 & 1.58 & 0.25 & 0.06 \\
+P & 0.5 & 1.0 & 2.0 & 1.08 & 0.25 & 0.06 \\
+Q & 0.5 & 1.0 & 1.5 & 1.00 & 0.17 & 0.03 \\
+R & 0.25 & 0.5 & 1.0 & 0.54 & 0.13 & 0.02 \\
+S & 0.5 & 1.0 & 2.0 & 1.08 & 0.25 & 0.06 \\
+T & 0.5 & 1.0 & 1.5 & 1.00 & 0.17 & 0.03 \\
+U & 0.5 & 1.0 & 2.0 & 1.08 & 0.25 & 0.06 \\
+V & 0.25 & 0.5 & 1.0 & 0.54 & 0.13 & 0.02 \\
+W & 1.0 & 1.5 & 2.5 & 1.58 & 0.25 & 0.06 \\
+X & 0.5 & 1.0 & 1.5 & 1.00 & 0.17 & 0.03 \\
+Y & 1.5 & 2.0 & 3.0 & 2.08 & 0.25 & 0.06 \\
+Z & 0.5 & 1.0 & 1.5 & 1.00 & 0.17 & 0.03 \\ \bottomrule
+\end{tabular}
+\caption{PERT Time Estimates for All Activities}
+\label{tab:pert-estimates}
+\end{table}
+
+% ============================================================================
+\section{Critical Path PERT Analysis}
+
+\subsection{Critical Path Expected Duration}
+Sum of expected times (TE) for all critical path activities:
+
+\begin{align*}
+\text{Critical Path TE} &= TE_A + TE_B + TE_D + TE_E + TE_F + TE_G + TE_J \\
+&\quad + TE_L + TE_M + TE_N + TE_O + TE_P + TE_R \\
+&\quad + TE_S + TE_T + TE_U + TE_V + TE_X + TE_Z \\
+&= 1.00 + 1.08 + 1.08 + 2.08 + 1.08 + 2.08 + 6.17 \\
+&\quad + 2.08 + 2.08 + 2.08 + 1.58 + 1.08 + 0.54 \\
+&\quad + 1.08 + 1.00 + 1.08 + 0.54 + 1.00 + 1.00 \\
+&= \textbf{30.29 weeks}
+\end{align*}
+
+\subsection{Critical Path Variance}
+Sum of variances for all critical path activities:
+
+\begin{align*}
+\text{Critical Path Variance} &= \sum \sigma^2_{\text{critical activities}} \\
+&= 0.03 + 0.06 + 0.06 + 0.06 + 0.06 + 0.06 + 0.25 \\
+&\quad + 0.06 + 0.06 + 0.06 + 0.06 + 0.06 + 0.02 \\
+&\quad + 0.06 + 0.03 + 0.06 + 0.02 + 0.03 + 0.03 \\
+&= \textbf{1.13 weeks²}
+\end{align*}
+
+\subsection{Critical Path Standard Deviation}
+\[ \sigma_{\text{project}} = \sqrt{1.13} = \textbf{1.06 weeks} \]
+
+% ============================================================================
+\section{Probability Analysis}
+
+Using the normal distribution, we can calculate the probability of completing the project within specific timeframes.
+
+\subsection{Probability of Completing Within 30 Weeks}
+\[ Z = \frac{T - TE}{\sigma} = \frac{30 - 30.29}{1.06} = -0.27 \]
+
+From standard normal distribution table: P(Z < -0.27) ≈ 39.4\%
+
+\textbf{Interpretation:} There is approximately a 39\% chance of completing the project within 30 weeks.
+
+\subsection{Probability of Completing Within 32 Weeks}
+\[ Z = \frac{32 - 30.29}{1.06} = 1.61 \]
+
+From standard normal distribution table: P(Z < 1.61) ≈ 94.6\%
+
+\textbf{Interpretation:} There is approximately a 95\% chance of completing the project within 32 weeks.
+
+\subsection{Duration for 90\% Confidence}
+For 90\% confidence, Z = 1.28:
+\[ T = TE + Z \times \sigma = 30.29 + (1.28 \times 1.06) = 31.65 \text{ weeks} \]
+
+\textbf{Interpretation:} To have 90\% confidence in meeting the deadline, plan for approximately 32 weeks.
+
+% ============================================================================
+\section{PERT Insights}
+
+\subsection{High-Variance Activities}
+Activities with highest uncertainty (variance):
+\begin{itemize}
+    \item J: Backend Development (σ² = 0.25)
+    \item K: Frontend Development (σ² = 0.25)
+\end{itemize}
+
+These activities warrant:
+\begin{itemize}
+    \item Additional risk mitigation
+    \item More frequent monitoring
+    \item Contingency planning
+    \item Potential for resource buffering
+\end{itemize}
+
+\subsection{Project Schedule Confidence}
+Given the critical path standard deviation of 1.06 weeks:
+\begin{itemize}
+    \item 50\% confidence: 30.3 weeks
+    \item 68\% confidence: 31.4 weeks (1σ)
+    \item 95\% confidence: 32.4 weeks (2σ)
+    \item 99.7\% confidence: 33.5 weeks (3σ)
+\end{itemize}
+
+\subsection{Recommendations}
+\begin{enumerate}
+    \item Communicate the 30-week schedule as the expected duration, not guaranteed
+    \item Build a 2-week buffer for 95\% confidence (total 32 weeks)
+    \item Focus risk management on Backend and Frontend Development
+    \item Monitor actual vs. estimated durations weekly to update projections
+    \item Consider fast-tracking or crashing if delays occur in critical activities
+\end{enumerate}

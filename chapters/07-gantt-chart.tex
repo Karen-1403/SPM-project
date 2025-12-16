@@ -1,0 +1,129 @@
+% ============================================================================
+% CHAPTER 6: GANTT CHART
+% ============================================================================
+
+\chapter{Gantt Chart}
+
+This chapter presents the project schedule in Gantt chart format, showing all tasks, their durations, dependencies, and key milestones. The Gantt chart provides a visual timeline enabling stakeholders to understand the project sequence and critical dates.
+
+% ============================================================================
+\section{Gantt Chart Overview}
+
+The Gantt chart illustrates:
+\begin{itemize}
+    \item Task names and hierarchical relationships
+    \item Start and finish dates for each task
+    \item Task durations
+    \item Dependencies between tasks
+    \item Critical path activities
+    \item Project milestones
+    \item Resource assignments
+\end{itemize}
+
+% ============================================================================
+\section{Project Milestones}
+
+Milestones are significant checkpoints that mark the completion of major deliverables or phase transitions. The following table lists all project milestones:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}clp{7cm}@{}}
+\toprule
+\textbf{ID} & \textbf{Milestone} & \textbf{Date} \\ \midrule
+M1 & Project Kickoff & January 15, 2026 \\
+M2 & Project Charter Approved & February 11, 2026 \\
+M3 & Requirements Baselined & March 4, 2026 \\
+M4 & Design Approval & April 1, 2026 \\
+M5 & Development Complete & June 10, 2026 \\
+M6 & Testing Complete & July 15, 2026 \\
+M7 & Staff Training Complete & July 28, 2026 \\
+M8 & Go-Live & August 1, 2026 \\
+M9 & Project Closure & August 15, 2026 \\ \bottomrule
+\end{tabular}
+\caption{Project Milestones}
+\label{tab:milestones}
+\end{table}
+
+% ============================================================================
+\section{Milestone Justifications}
+
+\subsection{M1: Project Kickoff (January 15, 2026)}
+\textbf{Significance:} Marks the official start of the project. The kickoff meeting aligns all stakeholders on objectives, scope, and success criteria.
+
+\textbf{Justification:} Essential to establish team commitment and ensure all parties understand their roles. Delays here cascade through the entire project timeline.
+
+\subsection{M2: Project Charter Approved (February 11, 2026)}
+\textbf{Significance:} Formal authorization to proceed, with defined scope, budget, and authority.
+
+\textbf{Justification:} Without charter approval, the project lacks official authorization to allocate resources and incur costs. This milestone ensures stakeholder buy-in and management support.
+
+\subsection{M3: Requirements Baselined (March 4, 2026)}
+\textbf{Significance:} Complete, reviewed, and approved requirements documentation.
+
+\textbf{Justification:} Establishes the foundation for design and development. A stable requirements baseline prevents scope creep and rework. Changes after this point require formal change control.
+
+\subsection{M4: Design Approval (April 1, 2026)}
+\textbf{Significance:} Architecture, database schema, and UI designs finalized and approved.
+
+\textbf{Justification:} Ensures technical approach is sound before significant development investment. Prevents costly architectural changes during implementation. Critical for parallel development streams to begin.
+
+\subsection{M5: Development Complete (June 10, 2026)}
+\textbf{Significance:} All coding and unit testing finished; application feature-complete.
+
+\textbf{Justification:} Signals readiness for comprehensive integration and system testing. Allows adequate time (5 weeks) for rigorous QA before go-live deadline. Missing this milestone jeopardizes the August deployment.
+
+\subsection{M6: Testing Complete (July 15, 2026)}
+\textbf{Significance:} All testing phases completed with acceptable defect resolution.
+
+\textbf{Justification:} Confirms system meets quality standards and is ready for production. Provides 2-week buffer for deployment activities and staff training. UAT sign-off at this milestone is mandatory for go-live approval.
+
+\subsection{M7: Staff Training Complete (July 28, 2026)}
+\textbf{Significance:} All registrar staff and support personnel trained on the new system.
+
+\textbf{Justification:} Ensures users can effectively operate the system on day one. Insufficient training leads to errors, inefficiency, and user resistance. Completing training 4 days before go-live allows practice time.
+
+\subsection{M8: Go-Live (August 1, 2026)}
+\textbf{Significance:} System operational in production for Fall 2026 registration.
+
+\textbf{Justification:} The most critical milestone. Fall registration begins August 5, requiring system availability by August 1. Missing this deadline delays value realization by an entire semester and damages stakeholder confidence.
+
+\subsection{M9: Project Closure (August 15, 2026)}
+\textbf{Significance:} Final documentation, lessons learned, and formal project closure.
+
+\textbf{Justification:} Ensures knowledge capture for future projects and transitions the system to operations. Provides 2 weeks post-go-live for hypercare support and issue resolution before formal closure.
+
+% ============================================================================
+\section{Gantt Chart Visualization}
+
+The Gantt chart below was created using Microsoft Project and shows the complete project schedule:
+
+\begin{figure}[h]
+\centering
+% Insert Gantt chart image here (export from MS Project as PDF for vector quality)
+\fbox{\parbox{\textwidth}{\centering
+    \vspace{4cm}
+    \textit{[Insert Gantt Chart from Microsoft Project here]}\\
+    \textit{Export as PDF format to maintain vector quality and readability when zooming}\\
+    \textit{Ensure all milestones are marked with diamond symbols}\\
+    \textit{Show critical path in red or highlighted color}
+    \vspace{4cm}
+}}
+% \includegraphics[width=\textwidth]{gantt-chart.pdf}
+\caption{Project Gantt Chart with Milestones}
+\label{fig:gantt-chart}
+\end{figure}
+
+% ============================================================================
+\section{Schedule Notes}
+
+\begin{itemize}
+    \item \textbf{Critical Path:} Activities on the critical path are highlighted on the Gantt chart. Any delay in these activities directly impacts the project end date.
+    
+    \item \textbf{Dependencies:} Finish-to-Start (FS) dependencies are primarily used. Some parallel activities occur during the design and development phases.
+    
+    \item \textbf{Resource Constraints:} The schedule assumes resource availability as per the resource allocation plan. Resource conflicts are resolved through leveling.
+    
+    \item \textbf{Buffers:} A 2-week buffer exists between testing completion and go-live to accommodate unforeseen issues.
+    
+    \item \textbf{Baseline:} The schedule shown represents the baseline. Actuals and variances will be tracked during project execution.
+\end{itemize}

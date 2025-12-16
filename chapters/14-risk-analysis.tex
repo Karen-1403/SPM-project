@@ -1,0 +1,261 @@
+% ============================================================================
+% CHAPTER 13: RISK ANALYSIS
+% ============================================================================
+
+\chapter{Risk Analysis}
+
+This chapter identifies, analyzes, and provides mitigation strategies for project risks. It includes a comprehensive risk register and a probability-impact matrix to prioritize risk management efforts.
+
+% ============================================================================
+\section{Risk Management Approach}
+
+\subsection{Risk Categories}
+\begin{itemize}
+    \item \textbf{Technical Risks:} Technology, architecture, integration challenges
+    \item \textbf{Schedule Risks:} Timeline and dependency issues
+    \item \textbf{Resource Risks:} Availability and capability of team members
+    \item \textbf{Requirements Risks:} Scope and requirements stability
+    \item \textbf{External Risks:} Third-party dependencies and stakeholder issues
+\end{itemize}
+
+\subsection{Risk Assessment Scale}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}clcp{5cm}@{}}
+\toprule
+\multicolumn{3}{c}{\textbf{Probability Scale}} & \textbf{Impact Scale} \\ \midrule
+\textbf{Level} & \textbf{Label} & \textbf{\%} & \textbf{Description} \\ \midrule
+1 & Very Low & <10\% & Minimal impact on scope/schedule/cost \\
+2 & Low & 10-30\% & Minor impact, easily managed \\
+3 & Medium & 30-50\% & Moderate impact, requires management attention \\
+4 & High & 50-70\% & Significant impact, major management effort \\
+5 & Very High & >70\% & Severe impact, could jeopardize project \\ \bottomrule
+\end{tabular}
+\caption{Risk Probability and Impact Scale}
+\label{tab:risk-scale}
+\end{table}
+
+% ============================================================================
+\section{Risk Register}
+
+\begin{table}[h]
+\centering
+\tiny
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}clp{3cm}p{3.5cm}ccp{3cm}@{}}
+\toprule
+\textbf{ID} & \textbf{Category} & \textbf{Risk Description} & \textbf{Impact} & \textbf{P} & \textbf{I} & \textbf{Mitigation Strategy} \\ \midrule
+R1 & Technical & Integration with legacy student information system fails & Project delays; manual data entry required & 3 & 4 & Early integration testing; documented APIs; fallback plan \\
+R2 & Technical & Concurrency issues during high-traffic periods & System crashes during peak registration & 3 & 5 & Load testing; horizontal scaling; queue management \\
+R3 & Technical & Prerequisite rules too complex to automate & Incomplete automation; manual override needed & 2 & 3 & Early prototyping; iterative rule engine development \\
+R4 & Schedule & Requirements scope creep & Timeline extension; budget overrun & 4 & 4 & Formal change control; requirements freeze after design \\
+R5 & Schedule & Key personnel unavailable during development & Delays; knowledge gaps & 3 & 4 & Cross-training; documentation; backup resources \\
+R6 & Schedule & Testing discovers critical defects late & Delayed go-live date & 3 & 5 & Early testing; continuous integration; code reviews \\
+R7 & Resource & Insufficient developer expertise in chosen tech stack & Quality issues; productivity loss & 2 & 3 & Training; mentorship; select proven technologies \\
+R8 & Resource & QA team underestimates testing effort & Inadequate testing; poor quality & 3 & 4 & Detailed test planning; allocate buffer time \\
+R9 & Requirements & Unclear or changing prerequisite rules from registrar & Rework; incorrect implementation & 4 & 4 & Frequent BA-registrar meetings; documented approvals \\
+R10 & Requirements & User expectations exceed defined scope & Stakeholder dissatisfaction & 3 & 3 & Clear scope communication; demo prototypes early \\
+R11 & External & University authentication system downtime & Cannot test auth integration & 2 & 3 & Mock authentication for development; early coordination \\
+R12 & External & Registrar staff resistance to new system & Poor adoption; parallel old processes & 2 & 4 & Early stakeholder engagement; comprehensive training \\
+R13 & Technical & Database performance issues with large datasets & Slow response times; user frustration & 3 & 4 & Database optimization; indexing strategy; caching \\
+R14 & Schedule & Unrealistic project timeline & Rushed work; cut corners; quality issues & 2 & 5 & Realistic scheduling using PERT; buffer time \\
+R15 & Technical & Security vulnerabilities discovered & Data breach risk; compliance issues & 2 & 5 & Security reviews; penetration testing; secure coding practices \\ \bottomrule
+\end{tabular}
+\caption{Risk Register with Mitigation Strategies}
+\label{tab:risk-register}
+\end{table}
+
+\textit{Note: P = Probability (1-5), I = Impact (1-5)}
+
+% ============================================================================
+\section{Probability-Impact Matrix}
+
+The probability-impact matrix visualizes risk severity to prioritize risk management efforts.
+
+\begin{figure}[h]
+\centering
+% Insert probability-impact matrix diagram here (create in Excel/Visio, export as PDF)
+\fbox{\parbox{0.8\textwidth}{\centering
+    \vspace{4cm}
+    \textit{[Insert Probability-Impact Matrix from MS-Visio here]}\\
+    \textit{Create a 5x5 grid with:}\\
+    \textit{- Y-axis: Impact (1-5, bottom to top)}\\
+    \textit{- X-axis: Probability (1-5, left to right)}\\
+    \textit{- Color zones: Green (low), Yellow (medium), Red (high)}\\
+    \textit{- Plot each risk ID at its (P, I) coordinates}\\
+    \textit{Export as PDF for vector quality}
+    \vspace{4cm}
+}}
+% \includegraphics[width=0.8\textwidth]{risk-matrix.pdf}
+\caption{Risk Probability-Impact Matrix}
+\label{fig:risk-matrix}
+\end{figure}
+
+% ============================================================================
+\section{Risk Prioritization}
+
+\subsection{Risk Exposure Calculation}
+Risk Exposure = Probability × Impact
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}clccc@{}}
+\toprule
+\textbf{Risk ID} & \textbf{Risk} & \textbf{P} & \textbf{I} & \textbf{Exposure} \\ \midrule
+R2 & Concurrency issues & 3 & 5 & 15 \\
+R6 & Late critical defects & 3 & 5 & 15 \\
+R14 & Unrealistic timeline & 2 & 5 & 10 \\
+R15 & Security vulnerabilities & 2 & 5 & 10 \\
+R4 & Scope creep & 4 & 4 & 16 \\
+R9 & Changing requirements & 4 & 4 & 16 \\
+R1 & Legacy integration failure & 3 & 4 & 12 \\
+R5 & Personnel unavailability & 3 & 4 & 12 \\
+R8 & Inadequate testing effort & 3 & 4 & 12 \\
+R12 & Staff resistance & 2 & 4 & 8 \\
+R13 & Database performance & 3 & 4 & 12 \\
+R3 & Complex prerequisite rules & 2 & 3 & 6 \\
+R7 & Insufficient expertise & 2 & 3 & 6 \\
+R10 & Scope-expectation mismatch & 3 & 3 & 9 \\
+R11 & Auth system downtime & 2 & 3 & 6 \\ \bottomrule
+\end{tabular}
+\caption{Risk Exposure Ranking (High to Low)}
+\label{tab:risk-exposure}
+\end{table}
+
+% ============================================================================
+\section{Top Risks - Detailed Mitigation Plans}
+
+\subsection{R4 \& R9: Scope Creep and Changing Requirements (Exposure: 16)}
+
+\textbf{Prevention:}
+\begin{itemize}
+    \item Establish requirements baseline with formal sign-off
+    \item Implement strict change control process
+    \item Freeze requirements after design approval
+\end{itemize}
+
+\textbf{Monitoring:}
+\begin{itemize}
+    \item Weekly scope review meetings
+    \item Track all change requests
+    \item Impact analysis for proposed changes
+\end{itemize}
+
+\textbf{Response Plan:}
+\begin{itemize}
+    \item Defer non-critical changes to Phase 2
+    \item Escalate scope changes to steering committee
+    \item Adjust timeline/budget if critical changes approved
+\end{itemize}
+
+\subsection{R2 \& R6: Concurrency Issues and Late Defects (Exposure: 15)}
+
+\textbf{Prevention:}
+\begin{itemize}
+    \item Early and continuous load testing
+    \item Implement automated testing from Day 1
+    \item Code reviews for all critical components
+    \item Stress testing in staging environment
+\end{itemize}
+
+\textbf{Monitoring:}
+\begin{itemize}
+    \item Daily automated test runs
+    \item Weekly performance benchmarking
+    \item Defect trend analysis
+\end{itemize}
+
+\textbf{Response Plan:}
+\begin{itemize}
+    \item Dedicated performance optimization sprint
+    \item Bring in specialized consultants if needed
+    \item Scale infrastructure if bottleneck identified
+    \item Implement circuit breakers and graceful degradation
+\end{itemize}
+
+\subsection{R1: Legacy System Integration Failure (Exposure: 12)}
+
+\textbf{Prevention:}
+\begin{itemize}
+    \item Early technical spike to validate integration approach
+    \item Request complete API documentation from IT department
+    \item Schedule integration testing in Week 8-10
+    \item Build mock services for development
+\end{itemize}
+
+\textbf{Monitoring:}
+\begin{itemize}
+    \item Weekly integration status meetings with IT
+    \item Integration test suite execution
+    \item API stability monitoring
+\end{itemize}
+
+\textbf{Response Plan:}
+\begin{itemize}
+    \item Fallback: Manual data export/import procedures
+    \item Escalate to IT management for API support
+    \item Consider hybrid approach (some manual processes)
+\end{itemize}
+
+% ============================================================================
+\section{Risk Response Strategies}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lp{9cm}@{}}
+\toprule
+\textbf{Strategy} & \textbf{Application} \\ \midrule
+\textbf{Avoid} & Scope freeze to avoid R4; proven technologies to avoid R7 \\
+\textbf{Mitigate} & Training to reduce R8 impact; load testing to reduce R2 probability \\
+\textbf{Transfer} & Consider vendor support for critical components \\
+\textbf{Accept} & R11 (auth downtime) - low exposure, accept with workaround \\
+\textbf{Exploit} & Early user involvement could increase adoption \\ \bottomrule
+\end{tabular}
+\caption{Risk Response Strategies}
+\label{tab:risk-response}
+\end{table}
+
+% ============================================================================
+\section{Risk Monitoring Plan}
+
+\subsection{Risk Review Frequency}
+\begin{itemize}
+    \item \textbf{Weekly:} Review top 5 risks during team meetings
+    \item \textbf{Monthly:} Full risk register review with stakeholders
+    \item \textbf{Phase Transitions:} Comprehensive risk reassessment
+    \item \textbf{Ad-hoc:} When new risks identified or risk status changes
+\end{itemize}
+
+\subsection{Risk Indicators}
+Early warning signs that risks are materializing:
+\begin{itemize}
+    \item Repeated scope clarification requests → R9 manifesting
+    \item Integration test failures → R1 manifesting
+    \item Performance test results degrading → R2, R13 manifesting
+    \item Team member absences increasing → R5 manifesting
+    \item Requirements freeze deadline missed → R4 manifesting
+\end{itemize}
+
+% ============================================================================
+\section{Contingency Reserve}
+
+Based on risk analysis, a \textbf{\$5,000 contingency reserve} (2.8\% of budget) has been allocated. This may be insufficient given the number of high-exposure risks.
+
+\textbf{Recommendation:} Consider increasing contingency to \textbf{\$10,000-\$15,000} (5-8\% of budget) to adequately address top risks if they materialize.
+
+% ============================================================================
+\section{Risk Management Conclusion}
+
+The project has \textbf{15 identified risks}, with 4 classified as high priority (exposure ≥ 15). The majority of risks are manageable through proactive mitigation strategies.
+
+\textbf{Key Risk Management Actions:}
+\begin{enumerate}
+    \item Implement strict scope and requirements control
+    \item Prioritize early integration and performance testing
+    \item Maintain close collaboration with registrar and IT stakeholders
+    \item Ensure adequate contingency reserves
+    \item Monitor risk indicators weekly
+\end{enumerate}
+
+With proper risk management discipline, the project has a strong probability of success within defined constraints.

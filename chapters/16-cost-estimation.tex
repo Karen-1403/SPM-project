@@ -1,0 +1,312 @@
+% ============================================================================
+% CHAPTER 15: COST ESTIMATION
+% ============================================================================
+
+\chapter{Cost Estimation}
+
+This chapter presents project cost estimation using two different methodologies: Bottom-Up Estimation and Parametric Estimation. The comparison of results provides confidence in cost accuracy and helps justify any variances.
+
+% ============================================================================
+\section{Cost Estimation Approach}
+
+Two complementary methods are used:
+\begin{enumerate}
+    \item \textbf{Bottom-Up Estimation:} Detailed cost buildup from individual work packages
+    \item \textbf{Parametric Estimation:} Statistical modeling based on project characteristics
+\end{enumerate}
+
+% ============================================================================
+\section{Method 1: Bottom-Up Cost Estimation}
+
+Bottom-up estimation calculates costs by estimating each work package and aggregating upward through the WBS.
+
+\subsection{Resource Rates}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Resource Type} & \textbf{Hourly Rate} \\ \midrule
+Project Manager & \$75/hour \\
+Business Analyst & \$65/hour \\
+Solution Architect & \$85/hour \\
+Technical Lead & \$80/hour \\
+Database Administrator & \$70/hour \\
+Backend Developer & \$65/hour \\
+Frontend Developer & \$60/hour \\
+UI/UX Designer & \$65/hour \\
+QA Engineer & \$55/hour \\
+DevOps Engineer & \$75/hour \\
+Security Specialist & \$80/hour \\
+Technical Writer & \$50/hour \\ \bottomrule
+\end{tabular}
+\caption{Resource Hourly Rates}
+\label{tab:resource-rates}
+\end{table}
+
+\subsection{Labor Cost Breakdown by Phase}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Resource} & \textbf{Hours} & \textbf{Rate} & \textbf{Total Cost} \\ \midrule
+\multicolumn{4}{l}{\textbf{Phase 1: Initiation \& Planning (4 weeks)}} \\
+Project Manager & 120 & \$75 & \$9,000 \\
+Business Analyst & 40 & \$65 & \$2,600 \\
+Solution Architect & 20 & \$85 & \$1,700 \\
+Technical Lead & 20 & \$80 & \$1,600 \\ \cmidrule{4-4}
+\multicolumn{3}{r}{\textbf{Phase 1 Subtotal:}} & \$14,900 \\ \midrule
+\multicolumn{4}{l}{\textbf{Phase 2: Requirements (3 weeks)}} \\
+Business Analyst (2) & 200 & \$65 & \$13,000 \\
+Project Manager & 60 & \$75 & \$4,500 \\
+Technical Writer & 40 & \$50 & \$2,000 \\ \cmidrule{4-4}
+\multicolumn{3}{r}{\textbf{Phase 2 Subtotal:}} & \$19,500 \\ \midrule
+\multicolumn{4}{l}{\textbf{Phase 3: Design (4 weeks)}} \\
+Solution Architect & 120 & \$85 & \$10,200 \\
+Technical Lead & 100 & \$80 & \$8,000 \\
+Database Administrator & 80 & \$70 & \$5,600 \\
+UI/UX Designer (2) & 240 & \$65 & \$15,600 \\
+Project Manager & 40 & \$75 & \$3,000 \\ \cmidrule{4-4}
+\multicolumn{3}{r}{\textbf{Phase 3 Subtotal:}} & \$42,400 \\ \midrule
+\multicolumn{4}{l}{\textbf{Phase 4: Development (10 weeks)}} \\
+Backend Developer (3) & 1,440 & \$65 & \$93,600 \\
+Frontend Developer (2) & 800 & \$60 & \$48,000 \\
+Database Administrator & 160 & \$70 & \$11,200 \\
+Technical Lead & 200 & \$80 & \$16,000 \\
+Integration Specialist & 160 & \$75 & \$12,000 \\
+Project Manager & 100 & \$75 & \$7,500 \\ \cmidrule{4-4}
+\multicolumn{3}{r}{\textbf{Phase 4 Subtotal:}} & \$188,300 \\ \midrule
+\multicolumn{4}{l}{\textbf{Phase 5: Testing (5 weeks)}} \\
+QA Engineer (3) & 600 & \$55 & \$33,000 \\
+Security Specialist & 80 & \$80 & \$6,400 \\
+DevOps Engineer & 80 & \$75 & \$6,000 \\
+Project Manager & 60 & \$75 & \$4,500 \\ \cmidrule{4-4}
+\multicolumn{3}{r}{\textbf{Phase 5 Subtotal:}} & \$49,900 \\ \midrule
+\multicolumn{4}{l}{\textbf{Phase 6: Deployment (4 weeks)}} \\
+DevOps Engineer & 120 & \$75 & \$9,000 \\
+Technical Writer & 80 & \$50 & \$4,000 \\
+Project Manager & 100 & \$75 & \$7,500 \\ \cmidrule{4-4}
+\multicolumn{3}{r}{\textbf{Phase 6 Subtotal:}} & \$20,500 \\ \midrule
+\multicolumn{3}{r}{\textbf{Total Labor Cost:}} & \textbf{\$335,500} \\ \bottomrule
+\end{tabular}
+\caption{Bottom-Up Labor Cost Estimation}
+\label{tab:bottom-up-labor}
+\end{table}
+
+\subsection{Non-Labor Costs}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Cost Category} & \textbf{Amount} \\ \midrule
+\textbf{Infrastructure} & \\
+\quad Development servers (cloud) & \$8,000 \\
+\quad Staging environment & \$5,000 \\
+\quad Production servers (initial setup) & \$12,000 \\ \cmidrule{2-2}
+\quad \textbf{Infrastructure Subtotal} & \$25,000 \\ \midrule
+\textbf{Software Licenses} & \\
+\quad Development tools and IDEs & \$5,000 \\
+\quad Database licenses & \$4,000 \\
+\quad Project management software & \$2,000 \\
+\quad Testing tools & \$4,000 \\ \cmidrule{2-2}
+\quad \textbf{Software Subtotal} & \$15,000 \\ \midrule
+\textbf{Other Costs} & \\
+\quad Training materials & \$3,000 \\
+\quad Documentation & \$2,000 \\
+\quad Contingency reserve (2.8\%) & \$10,500 \\ \cmidrule{2-2}
+\quad \textbf{Other Subtotal} & \$15,500 \\ \midrule
+\textbf{Total Non-Labor Cost} & \textbf{\$55,500} \\ \bottomrule
+\end{tabular}
+\caption{Non-Labor Cost Breakdown}
+\label{tab:non-labor-costs}
+\end{table}
+
+\subsection{Bottom-Up Total}
+
+\begin{align*}
+\text{Total Labor Cost} &= \$335,500 \\
+\text{Total Non-Labor Cost} &= \$55,500 \\
+\text{Overhead (10\% of labor)} &= \$33,550 \\
+\hline
+\text{Bottom-Up Total Estimate} &= \textbf{\$424,550}
+\end{align*}
+
+\textbf{Note:} This estimate is higher than the approved budget of \$180,000, indicating the budget assumes internal university resources at lower effective rates or subsidized infrastructure.
+
+% ============================================================================
+\section{Method 2: Parametric Cost Estimation}
+
+Parametric estimation uses statistical relationships between historical data and project parameters.
+
+\subsection{Cost Drivers and Parameters}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Parameter} & \textbf{Value} & \textbf{Unit Cost} \\ \midrule
+Lines of Code (Estimated) & 25,000 LOC & \$15/LOC \\
+Function Points & 180 FP & \$950/FP \\
+Team Size × Duration & 8 people × 7 months & \$4,500/person-month \\
+Use Cases & 35 use cases & \$2,000/use case \\ \bottomrule
+\end{tabular}
+\caption{Parametric Cost Drivers}
+\label{tab:parametric-drivers}
+\end{table}
+
+\subsection{Parametric Calculations}
+
+\textbf{Method 2A: Lines of Code}
+\[ \text{Cost} = 25,000 \text{ LOC} \times \$15/\text{LOC} = \$375,000 \]
+
+\textbf{Method 2B: Function Points}
+\[ \text{Cost} = 180 \text{ FP} \times \$950/\text{FP} = \$171,000 \]
+
+\textbf{Method 2C: Team Size × Duration}
+\[ \text{Cost} = 8 \text{ people} \times 7 \text{ months} \times \$4,500 = \$252,000 \]
+
+\textbf{Method 2D: Use Cases}
+\[ \text{Cost} = 35 \text{ use cases} \times \$2,000 = \$70,000 \]
+
+\subsection{Parametric Average}
+\[ \text{Parametric Average} = \frac{\$375,000 + \$171,000 + \$252,000 + \$70,000}{4} = \textbf{\$217,000} \]
+
+% ============================================================================
+\section{Comparison of Methods}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Method} & \textbf{Estimate} & \textbf{Variance from Budget} \\ \midrule
+Approved Budget & \$180,000 & 0\% \\
+Bottom-Up Estimation & \$424,550 & +136\% \\
+Parametric (LOC) & \$375,000 & +108\% \\
+Parametric (Function Points) & \$171,000 & -5\% \\
+Parametric (Team×Duration) & \$252,000 & +40\% \\
+Parametric (Use Cases) & \$70,000 & -61\% \\
+\textbf{Parametric Average} & \textbf{\$217,000} & \textbf{+21\%} \\ \midrule
+\textbf{Method Average (Bottom-Up + Parametric)} & \textbf{\$320,775} & \textbf{+78\%} \\ \bottomrule
+\end{tabular}
+\caption{Cost Estimation Comparison}
+\label{tab:cost-comparison}
+\end{table}
+
+% ============================================================================
+\section{Analysis of Inconsistencies}
+
+\subsection{Why Estimates Exceed Budget}
+
+The significant variance between estimation methods and the approved budget can be explained by:
+
+\begin{enumerate}
+    \item \textbf{Resource Cost Assumptions}
+    \begin{itemize}
+        \item Bottom-up uses market rates (\$50-\$85/hour)
+        \item Budget likely assumes internal university staff at lower effective rates
+        \item University may have existing infrastructure reducing capital costs
+    \end{itemize}
+    
+    \item \textbf{Parametric Model Calibration}
+    \begin{itemize}
+        \item Industry parametric models reflect commercial development costs
+        \item Academic/internal projects often have lower effective costs
+        \item Some parametric methods (use cases at \$70K) underestimate significantly
+    \end{itemize}
+    
+    \item \textbf{Scope Interpretation}
+    \begin{itemize}
+        \item Estimates may include more comprehensive scope than budgeted
+        \item Budget may assume phased delivery (MVP first, enhancements later)
+        \item Some features may be deferred post-initial release
+    \end{itemize}
+    
+    \item \textbf{Hidden Subsidies}
+    \begin{itemize}
+        \item University IT provides infrastructure at no project cost
+        \item Existing licenses reduce software costs
+        \item Student assistants or part-time staff at lower rates
+    \end{itemize}
+\end{enumerate}
+
+\subsection{Reconciliation}
+
+\textbf{Adjusted Estimate for University Context:}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Cost Category} & \textbf{Adjusted Amount} \\ \midrule
+Labor (40\% of market rates due to internal resources) & \$134,200 \\
+Infrastructure (subsidized by IT department) & \$10,000 \\
+Software Licenses (existing licenses leveraged) & \$8,000 \\
+Other direct costs & \$15,000 \\
+Contingency & \$12,800 \\ \midrule
+\textbf{Adjusted Total} & \textbf{\$180,000} \\ \bottomrule
+\end{tabular}
+\caption{Reconciled Cost Estimate}
+\label{tab:reconciled-cost}
+\end{table}
+
+This reconciliation shows that the \$180,000 budget is achievable when accounting for:
+\begin{itemize}
+    \item Internal university resources (staff already on payroll)
+    \item IT department subsidies (infrastructure, licenses)
+    \item Academic pricing for software and tools
+    \item Efficient project execution minimizing waste
+\end{itemize}
+
+% ============================================================================
+\section{Cost Estimation Confidence}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Method} & \textbf{Confidence Level} & \textbf{Rationale} \\ \midrule
+Bottom-Up & High & Detailed work package analysis \\
+Parametric (FP) & Medium & Closest to budget; FP reliable for web apps \\
+Parametric (Team×Duration) & Medium & Reasonable for 7-month project \\
+Parametric (LOC) & Low & LOC estimates often inaccurate early \\
+Parametric (Use Cases) & Low & Suspiciously low; likely miscalibrated \\ \bottomrule
+\end{tabular}
+\caption{Estimation Method Confidence}
+\label{tab:estimation-confidence}
+\end{table}
+
+% ============================================================================
+\section{Cost Estimation Conclusion}
+
+\subsection{Recommended Budget}
+\textbf{\$180,000 - \$200,000} (approved budget with contingency buffer)
+
+\subsection{Justification}
+\begin{itemize}
+    \item Function Point parametric (\$171K) validates budget feasibility
+    \item Reconciled estimate matches approved budget when adjusting for university context
+    \item Contingency reserve (\$12,800-\$20,000) provides cushion for uncertainties
+    \item Bottom-up commercial estimate (\$424K) confirms scope is substantial but university context allows lower costs
+\end{itemize}
+
+\subsection{Cost Control Recommendations}
+\begin{enumerate}
+    \item Track actual costs weekly against approved budget
+    \item Use Earned Value Management (EVM) for performance measurement
+    \item Escalate if actuals exceed 10\% variance
+    \item Leverage university resources and existing infrastructure
+    \item Negotiate academic pricing for all external tools/licenses
+    \item Defer nice-to-have features if approaching budget limits
+\end{enumerate}
+
+\subsection{Risk Assessment}
+\textbf{Cost Risk: Medium}
+\begin{itemize}
+    \item Budget is tight but achievable with disciplined execution
+    \item Contingency reserve (7-11\%) provides reasonable buffer
+    \item Major cost risks: scope creep, resource availability, longer development time
+    \item Mitigation: Strict change control, agile prioritization, regular cost reviews
+\end{itemize}

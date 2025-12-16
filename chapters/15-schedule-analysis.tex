@@ -1,0 +1,231 @@
+% ============================================================================
+% CHAPTER 14: SCHEDULE ANALYSIS
+% ============================================================================
+
+\chapter{Schedule Analysis: ES, EF, LS, LF, and Float}
+
+This chapter presents detailed schedule analysis for all project activities using the Critical Path Method (CPM). For each activity, we calculate Early Start (ES), Early Finish (EF), Late Start (LS), Late Finish (LF), Free Float, and Total Float.
+
+% ============================================================================
+\section{CPM Analysis Definitions}
+
+\begin{description}
+    \item[Early Start (ES)] The earliest time an activity can start, assuming all predecessors are completed as early as possible.
+    
+    \item[Early Finish (EF)] The earliest time an activity can finish. EF = ES + Duration.
+    
+    \item[Late Start (LS)] The latest time an activity can start without delaying the project. LS = LF - Duration.
+    
+    \item[Late Finish (LF)] The latest time an activity can finish without delaying the project.
+    
+    \item[Total Float (TF)] The amount of time an activity can be delayed without delaying the project. TF = LS - ES = LF - EF.
+    
+    \item[Free Float (FF)] The amount of time an activity can be delayed without delaying any successor activity. FF = (Minimum ES of successors) - EF.
+\end{description}
+
+% ============================================================================
+\section{Forward Pass Calculations}
+
+The forward pass determines ES and EF for all activities, starting from the project start.
+
+\subsection{Forward Pass Rules}
+\begin{itemize}
+    \item ES of first activity = 0
+    \item EF = ES + Duration
+    \item ES of an activity = Maximum EF of all predecessors
+\end{itemize}
+
+% ============================================================================
+\section{Backward Pass Calculations}
+
+The backward pass determines LS and LF for all activities, starting from the project end.
+
+\subsection{Backward Pass Rules}
+\begin{itemize}
+    \item LF of last activity = EF of last activity
+    \item LS = LF - Duration
+    \item LF of an activity = Minimum LS of all successors
+\end{itemize}
+
+% ============================================================================
+\section{Complete Schedule Analysis Table}
+
+\begin{table}[h]
+\centering
+\tiny
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lcccccccl@{}}
+\toprule
+\textbf{Activity} & \textbf{Duration} & \textbf{ES} & \textbf{EF} & \textbf{LS} & \textbf{LF} & \textbf{TF} & \textbf{FF} & \textbf{Critical?} \\
+\textbf{ID} & \textbf{(weeks)} & & & & & \textbf{(weeks)} & \textbf{(weeks)} & \\ \midrule
+A & 1 & 0 & 1 & 0 & 1 & 0 & 0 & Yes \\
+B & 1 & 1 & 2 & 1 & 2 & 0 & 0 & Yes \\
+C & 1 & 1 & 2 & 2 & 3 & 1 & 1 & No \\
+D & 1 & 2 & 3 & 2 & 3 & 0 & 0 & Yes \\
+E & 2 & 3 & 5 & 3 & 5 & 0 & 0 & Yes \\
+F & 1 & 5 & 6 & 5 & 6 & 0 & 0 & Yes \\
+G & 2 & 6 & 8 & 6 & 8 & 0 & 0 & Yes \\
+H & 1.5 & 6 & 7.5 & 6.5 & 8 & 0.5 & 0 & No \\
+I & 2 & 6 & 8 & 9 & 11 & 3 & 3 & No \\
+J & 6 & 8 & 14 & 8 & 14 & 0 & 0 & Yes \\
+K & 5 & 8 & 13 & 11 & 16 & 3 & 1 & No \\
+L & 2 & 14 & 16 & 14 & 16 & 0 & 0 & Yes \\
+M & 2 & 16 & 18 & 16 & 18 & 0 & 0 & Yes \\
+N & 2 & 18 & 20 & 18 & 20 & 0 & 0 & Yes \\
+O & 1.5 & 20 & 21.5 & 20 & 21.5 & 0 & 0 & Yes \\
+P & 1 & 21.5 & 22.5 & 21.5 & 22.5 & 0 & 0 & Yes \\
+Q & 1 & 21.5 & 22.5 & 22.5 & 23.5 & 1 & 1 & No \\
+R & 0.5 & 22.5 & 23 & 22.5 & 23 & 0 & 0 & Yes \\
+S & 1 & 23 & 24 & 23 & 24 & 0 & 0 & Yes \\
+T & 1 & 24 & 25 & 24 & 25 & 0 & 0 & Yes \\
+U & 1 & 25 & 26 & 25 & 26 & 0 & 0 & Yes \\
+V & 0.5 & 26 & 26.5 & 26 & 26.5 & 0 & 0 & Yes \\
+W & 1.5 & 6 & 7.5 & 25 & 26.5 & 18.5 & 18.5 & No \\
+X & 1 & 26.5 & 27.5 & 26.5 & 27.5 & 0 & 0 & Yes \\
+Y & 2 & 24 & 26 & 25.5 & 27.5 & 1.5 & 1.5 & No \\
+Z & 1 & 27.5 & 28.5 & 27.5 & 28.5 & 0 & 0 & Yes \\ \bottomrule
+\end{tabular}
+\caption{Complete Schedule Analysis for All Activities}
+\label{tab:schedule-analysis}
+\end{table}
+
+% ============================================================================
+\section{Critical Path Identification}
+
+Activities with \textbf{Total Float = 0} are on the critical path:
+
+\textbf{Critical Path: A → B → D → E → F → G → J → L → M → N → O → P → R → S → T → U → V → X → Z}
+
+\textbf{Project Duration: 28.5 weeks}
+
+% ============================================================================
+\section{Float Analysis}
+
+\subsection{Activities with Zero Float (Critical)}
+These 19 activities have no scheduling flexibility:
+\begin{itemize}
+    \item A, B, D, E, F, G, J, L, M, N, O, P, R, S, T, U, V, X, Z
+\end{itemize}
+
+\textbf{Management Implication:} Any delay in these activities directly delays project completion. Require intensive monitoring and resource priority.
+
+\subsection{Activities with Positive Total Float (Non-Critical)}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lccp{7cm}@{}}
+\toprule
+\textbf{Activity} & \textbf{TF} & \textbf{FF} & \textbf{Scheduling Flexibility} \\ \midrule
+C (WBS Creation) & 1 week & 1 week & Can delay 1 week without impact \\
+H (DB Design) & 0.5 weeks & 0 weeks & Can delay 0.5 weeks; constrain successors if delayed \\
+I (UI/UX Design) & 3 weeks & 3 weeks & Significant flexibility; can delay 3 weeks \\
+K (Frontend Dev) & 3 weeks & 1 week & Can delay 3 weeks; delays beyond 1 week impact successors \\
+Q (Security Testing) & 1 week & 1 week & Can delay 1 week without impact \\
+W (Training Material) & 18.5 weeks & 18.5 weeks & Extremely flexible; can start anytime before training \\
+Y (Documentation) & 1.5 weeks & 1.5 weeks & Some flexibility at project end \\ \bottomrule
+\end{tabular}
+\caption{Non-Critical Activities and Scheduling Flexibility}
+\label{tab:float-analysis}
+\end{table}
+
+% ============================================================================
+\section{Free Float vs. Total Float Analysis}
+
+\subsection{Activities Where FF < TF}
+\begin{itemize}
+    \item \textbf{H (DB Design):} TF = 0.5, FF = 0\\
+    Cannot delay without affecting immediate successors, though small total float exists
+    
+    \item \textbf{K (Frontend Dev):} TF = 3, FF = 1\\
+    Can delay 3 weeks without delaying project, but only 1 week without delaying next activity (M - Unit Testing)
+\end{itemize}
+
+\textbf{Interpretation:} These activities have some project-level scheduling flexibility (TF) but limited flexibility regarding their successors (FF). Delaying them may not delay the final project but will constrain successor activities.
+
+\subsection{Activities Where FF = TF}
+Most non-critical activities have FF = TF, meaning they can be delayed by their float amount without impacting either successors or the project end date.
+
+% ============================================================================
+\section{Schedule Compression Opportunities}
+
+If the project schedule needs to be accelerated, consider:
+
+\subsection{Fast-Tracking Opportunities}
+Execute activities in parallel rather than sequence:
+\begin{itemize}
+    \item \textbf{H \& I:} Database Design and UI/UX Design can overlap more
+    \item \textbf{P \& Q:} Performance and Security Testing can run fully parallel
+    \item \textbf{Early W:} Training Material Prep can start much earlier (18.5 weeks float)
+\end{itemize}
+
+\subsection{Crashing Opportunities}
+Add resources to reduce critical path activity durations:
+\begin{itemize}
+    \item \textbf{J (Backend Dev):} 6 weeks - Add developers to reduce duration
+    \item \textbf{N (Integration Testing):} 2 weeks - Add QA resources
+    \item \textbf{E (Requirements):} 2 weeks - Add business analysts
+\end{itemize}
+
+\textbf{Cost-Benefit:} Crashing critical activities requires additional cost. Only justified if meeting deadline is essential and benefits outweigh crash costs.
+
+% ============================================================================
+\section{Schedule Risk Analysis}
+
+\subsection{Critical Path Sensitivity}
+With 19 out of 26 activities on the critical path (\textbf{73\% of activities}), the schedule has:
+\begin{itemize}
+    \item \textbf{Low flexibility:} Most activities are critical
+    \item \textbf{High risk:} Many points where delays can cascade
+    \item \textbf{Requires tight control:} Close monitoring essential
+\end{itemize}
+
+\subsection{Float Distribution}
+\begin{itemize}
+    \item \textbf{73\% of activities:} Zero float (critical)
+    \item \textbf{27\% of activities:} Positive float (non-critical)
+    \item \textbf{Average float (non-critical):} 4.1 weeks
+\end{itemize}
+
+\subsection{Near-Critical Paths}
+Activities with minimal float (< 1 week) that could become critical:
+\begin{itemize}
+    \item C: 1 week float
+    \item H: 0.5 weeks float
+    \item Q: 1 week float
+\end{itemize}
+
+Monitor these closely as they are one minor delay away from becoming critical.
+
+% ============================================================================
+\section{Schedule Management Recommendations}
+
+\begin{enumerate}
+    \item \textbf{Weekly Critical Path Review:} Track actual progress vs. planned for all critical activities
+    
+    \item \textbf{Early Warning System:} Monitor activities with <1 week float as they approach critical status
+    
+    \item \textbf{Resource Prioritization:} Allocate best resources to critical path activities
+    
+    \item \textbf{Float Consumption Tracking:} Monitor how non-critical activities consume their float
+    
+    \item \textbf{Schedule Baseline:} Maintain baseline and track variances
+    
+    \item \textbf{Fast-Track Training Prep:} Start Activity W (Training Materials) early to create more buffer
+    
+    \item \textbf{Parallel Testing:} Maximize parallelism between P and Q (Performance and Security Testing)
+    
+    \item \textbf{Contingency Time:} Consider adding 1-2 week buffer before go-live (currently minimal slack)
+\end{enumerate}
+
+% ============================================================================
+\section{Schedule Analysis Conclusion}
+
+The schedule analysis reveals a tightly controlled project with limited scheduling flexibility:
+\begin{itemize}
+    \item \textbf{Project Duration:} 28.5 weeks
+    \item \textbf{Critical Activities:} 19 out of 26 (73\%)
+    \item \textbf{Schedule Risk:} High - most activities are critical
+    \item \textbf{Key Recommendation:} Maintain strict schedule discipline and closely monitor critical path
+\end{itemize}
+
+The 2.65-year payback period and positive NPV indicate this schedule compression pressure is justified economically. However, rushing could compromise quality. Balance is essential.

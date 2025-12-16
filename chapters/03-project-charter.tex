@@ -1,0 +1,124 @@
+% ============================================================================
+% CHAPTER 2: PROJECT CHARTER
+% ============================================================================
+
+\chapter{Project Charter}
+
+The project charter formally authorizes the Online Course Registration Portal project and provides the project manager with authority to allocate organizational resources to project activities.
+
+% ============================================================================
+\section{Project Title}
+Online Course Registration Portal
+
+% ============================================================================
+\section{Project Purpose and Justification}
+
+The current course registration process at the university involves manual verification of prerequisites, lacks real-time seat availability updates, and provides no automated conflict detection. This leads to:
+
+\begin{itemize}
+    \item Registration errors requiring administrative intervention
+    \item Student frustration during peak registration periods
+    \item Inefficient use of registrar staff time
+    \item Delayed course enrollment confirmations
+\end{itemize}
+
+This project will develop a web-based portal that automates these processes, improving user experience and operational efficiency.
+
+% ============================================================================
+\section{Project Objectives}
+
+\begin{enumerate}
+    \item Develop a secure, scalable web portal accessible to all enrolled students
+    \item Implement automated prerequisite validation against student transcripts
+    \item Create a waitlist management system with automatic enrollment when seats open
+    \item Build real-time timetable conflict detection to prevent schedule overlaps
+    \item Support at least 1,000 concurrent users during peak registration
+    \item Reduce registration errors by 80\% compared to the current system
+    \item Achieve 95\% user satisfaction rating in post-deployment surveys
+\end{enumerate}
+
+% ============================================================================
+\section{High-Level Requirements}
+
+\subsection{Functional Requirements}
+\begin{itemize}
+    \item User authentication and role-based access control
+    \item Course catalog browsing with search and filtering
+    \item Real-time seat availability display
+    \item Prerequisite validation engine
+    \item Shopping cart functionality for course selection
+    \item Waitlist management with position tracking
+    \item Automated conflict detection for time, location, and exam schedules
+    \item Registration confirmation and receipt generation
+    \item Course drop/add functionality within allowed periods
+\end{itemize}
+
+\subsection{Non-Functional Requirements}
+\begin{itemize}
+    \item Response time under 2 seconds for 95\% of requests
+    \item 99.5\% system availability during registration periods
+    \item Support for 1,000+ concurrent users
+    \item Mobile-responsive interface
+    \item WCAG 2.1 Level AA accessibility compliance
+    \item Data encryption in transit and at rest
+\end{itemize}
+
+% ============================================================================
+\section{Project Manager and Authority}
+
+\textbf{Project Manager:} [Name]
+
+\textbf{Authority Level:}
+\begin{itemize}
+    \item Approve project expenditures up to \$10,000 without additional signoff
+    \item Assign and manage project team members
+    \item Make technical decisions within approved scope
+    \item Escalate scope changes to steering committee
+\end{itemize}
+
+% ============================================================================
+\section{Key Stakeholders}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Stakeholder} & \textbf{Role} & \textbf{Interest} \\ \midrule
+Registrar's Office & Primary User & System usability and accuracy \\
+Students & End Users & Easy registration process \\
+IT Department & Technical Support & System integration and maintenance \\
+Faculty & Indirect Users & Accurate enrollment data \\
+University Administration & Sponsor & ROI and strategic alignment \\
+Development Team & Implementation & Technical feasibility \\ \bottomrule
+\end{tabular}
+\caption{Key Project Stakeholders}
+\label{tab:stakeholders}
+\end{table}
+
+% ============================================================================
+\section{Preliminary Budget}
+
+Estimated total project cost: \$150,000 - \$200,000
+
+% ============================================================================
+\section{Project Risks}
+
+\begin{itemize}
+    \item Integration challenges with legacy student information systems
+    \item Unclear or changing prerequisite rules
+    \item Insufficient testing time before critical registration period
+    \item Resource availability during academic breaks
+\end{itemize}
+
+% ============================================================================
+\section{Approval}
+
+\vspace{1cm}
+
+\begin{tabular}{@{}ll@{}}
+\textbf{Project Sponsor:} & \rule{6cm}{0.4pt} \\
+& \\
+\textbf{Signature:} & \rule{6cm}{0.4pt} \\
+& \\
+\textbf{Date:} & \rule{6cm}{0.4pt} \\
+\end{tabular}

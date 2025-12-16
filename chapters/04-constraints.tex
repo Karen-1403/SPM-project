@@ -1,0 +1,141 @@
+% ============================================================================
+% CHAPTER 3: PROJECT TIME, SCOPE, AND COST CONSTRAINTS
+% ============================================================================
+
+\chapter{Project Time, Scope, and Cost Constraints}
+
+This chapter defines the fundamental constraints that will guide project planning and execution decisions. These three constraints form the traditional project management triangle, where changes to one constraint typically impact the others.
+
+% ============================================================================
+\section{Time Constraints}
+
+\subsection{Project Timeline}
+\begin{itemize}
+    \item \textbf{Project Start Date:} January 15, 2026
+    \item \textbf{Project End Date:} August 15, 2026
+    \item \textbf{Total Duration:} 7 months (approximately 30 weeks)
+    \item \textbf{Go-Live Date:} August 1, 2026 (before Fall semester registration)
+\end{itemize}
+
+\subsection{Critical Deadlines}
+\begin{itemize}
+    \item Requirements finalization: February 15, 2026
+    \item Design approval: March 15, 2026
+    \item Development completion: June 30, 2026
+    \item Testing completion: July 25, 2026
+    \item Staff training completion: July 28, 2026
+    \item Production deployment: July 31, 2026
+\end{itemize}
+
+\subsection{Time Constraints Justification}
+The go-live date is non-negotiable as it must precede the Fall 2026 registration period beginning August 5, 2026. Missing this deadline would require postponing deployment by an entire semester, significantly impacting ROI and stakeholder confidence.
+
+% ============================================================================
+\section{Scope Constraints}
+
+\subsection{In-Scope Features}
+The following features are included in the project scope:
+
+\begin{enumerate}
+    \item \textbf{Student Portal}
+    \begin{itemize}
+        \item User authentication via university credentials
+        \item Course catalog search and browsing
+        \item Course registration with prerequisite checking
+        \item Waitlist enrollment
+        \item Schedule visualization
+        \item Registration confirmation
+    \end{itemize}
+    
+    \item \textbf{Administrative Interface}
+    \begin{itemize}
+        \item Course and section management
+        \item Prerequisite rule configuration
+        \item Registration period management
+        \item Waitlist administration
+        \item Reporting and analytics dashboard
+    \end{itemize}
+    
+    \item \textbf{Backend Services}
+    \begin{itemize}
+        \item Prerequisite validation engine
+        \item Timetable conflict detection
+        \item Waitlist processing automation
+        \item Integration with student information system
+        \item Concurrent request handling
+    \end{itemize}
+\end{enumerate}
+
+\subsection{Out-of-Scope Features}
+The following features are explicitly excluded from the initial release:
+
+\begin{itemize}
+    \item Mobile native applications (iOS/Android)
+    \item Course recommendation engine
+    \item Degree audit functionality
+    \item Tuition payment processing
+    \item Third-party calendar integration (Google Calendar, Outlook)
+    \item Multi-language support
+    \item Advanced analytics and machine learning features
+\end{itemize}
+
+\subsection{Scope Change Management}
+Any proposed scope changes must:
+\begin{enumerate}
+    \item Be submitted via formal change request
+    \item Include impact analysis on time and cost
+    \item Receive steering committee approval
+    \item Be documented in project change log
+\end{enumerate}
+
+% ============================================================================
+\section{Cost Constraints}
+
+\subsection{Budget Allocation}
+The approved project budget is \textbf{\$180,000} distributed as follows:
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{Category} & \textbf{Amount} & \textbf{Percentage} \\ \midrule
+Personnel (Salaries) & \$120,000 & 66.7\% \\
+Infrastructure (Servers, Cloud) & \$25,000 & 13.9\% \\
+Software Licenses & \$15,000 & 8.3\% \\
+Testing and QA & \$10,000 & 5.6\% \\
+Training & \$5,000 & 2.8\% \\
+Contingency Reserve & \$5,000 & 2.8\% \\ \midrule
+\textbf{Total} & \textbf{\$180,000} & \textbf{100\%} \\ \bottomrule
+\end{tabular}
+\caption{Project Budget Allocation}
+\label{tab:budget-allocation}
+\end{table}
+
+\subsection{Cost Constraints}
+\begin{itemize}
+    \item Maximum budget cannot exceed \$200,000 (including contingency)
+    \item Monthly expenditure should not exceed \$30,000
+    \item Capital expenditures (servers, licenses) require separate approval
+    \item All expenses require documented justification
+\end{itemize}
+
+\subsection{Cost Control Measures}
+\begin{itemize}
+    \item Weekly budget reviews with project manager
+    \item Monthly variance analysis and reporting
+    \item Change requests must include cost impact assessment
+    \item Earned Value Management (EVM) tracking throughout project
+\end{itemize}
+
+% ============================================================================
+\section{Constraint Interdependencies}
+
+The three constraints are interdependent:
+
+\begin{itemize}
+    \item \textbf{Time-Scope:} Reducing scope can accelerate timeline; expanding scope extends timeline
+    \item \textbf{Time-Cost:} Accelerating timeline may require additional resources (increased cost)
+    \item \textbf{Scope-Cost:} Expanding scope directly increases development and testing costs
+\end{itemize}
+
+\textbf{Priority Order:} For this project, time is the primary constraint (fixed deadline), followed by scope (minimum viable features), with cost having some flexibility within the approved range.

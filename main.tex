@@ -1,0 +1,191 @@
+\documentclass[12pt,a4paper]{report}
+
+% ============================================================================
+% PACKAGE IMPORTS
+% ============================================================================
+
+% Font and encoding packages
+\usepackage{fontspec} % For custom fonts (requires XeLaTeX or LuaLaTeX)
+\usepackage[english]{babel}
+
+% Page layout
+\usepackage[a4paper, margin=1in]{geometry}
+
+% Graphics and figures - VECTOR GRAPHICS SUPPORT
+\usepackage{graphicx}
+\DeclareGraphicsExtensions{.pdf,.PDF,.eps,.EPS,.svg,.SVG} % Prefer vector formats
+\graphicspath{{images/}} % Set images directory
+
+% Tables
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+
+% Colors
+\usepackage{xcolor}
+
+% Hyperlinks and references
+\usepackage[hidelinks]{hyperref}
+\usepackage{cleveref}
+
+% Bibliography
+\usepackage[backend=bibtex,style=ieee]{biblatex}
+\addbibresource{references.bib}
+
+% Headers and footers
+\usepackage{fancyhdr}
+
+% Captions
+\usepackage{caption}
+\captionsetup{
+    font=small,
+    labelfont=bf,
+    format=plain,
+    justification=centering
+}
+
+% List spacing
+\usepackage{enumitem}
+
+% Multi-column support
+\usepackage{multicol}
+
+% Math symbols (if needed)
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+% Diagramming (optional - for creating diagrams in LaTeX)
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows,positioning,calc}
+
+% ============================================================================
+% FONT CONFIGURATION (Calibri as per requirements)
+% ============================================================================
+\setmainfont{Calibri}
+\setsansfont{Calibri}
+
+% Font size commands for consistency
+\newcommand{\maintitlesize}{\fontsize{14pt}{16.8pt}\selectfont\bfseries}
+\newcommand{\subtitlesize}{\fontsize{12pt}{14.4pt}\selectfont\bfseries}
+\newcommand{\maintextsize}{\fontsize{12pt}{14.4pt}\selectfont}
+\newcommand{\captionsize}{\fontsize{10pt}{12pt}\selectfont}
+
+% ============================================================================
+% PARAGRAPH FORMATTING (as per requirements)
+% ============================================================================
+\setlength{\parindent}{0.5in} % Tab at start of paragraphs
+\setlength{\parskip}{6pt} % 6pt after paragraphs
+\renewcommand{\baselinestretch}{1.0} % Single spacing
+
+% Space before paragraphs (12pt before)
+\usepackage{titlesec}
+\titlespacing*{\chapter}{0pt}{12pt}{6pt}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+\titlespacing*{\subsection}{0pt}{12pt}{6pt}
+\titlespacing*{\subsubsection}{0pt}{12pt}{6pt}
+
+% ============================================================================
+% CHAPTER AND SECTION FORMATTING
+% ============================================================================
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries}{\chaptertitlename\ \thechapter}{20pt}{\Huge}
+\titleformat{\section}
+  {\normalfont\subtitlesize}{\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\subtitlesize}{\thesubsection}{1em}{}
+
+% ============================================================================
+% PAGE NUMBERING AND HEADERS
+% ============================================================================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% ============================================================================
+% DOCUMENT INFORMATION
+% ============================================================================
+\title{Online Course Registration Portal}
+\author{Software Project Management Team}
+\date{\today}
+
+% ============================================================================
+% DOCUMENT CONTENT
+% ============================================================================
+\begin{document}
+
+% Cover Page (no page number)
+\pagenumbering{gobble}
+\input{chapters/00-cover}
+\cleardoublepage
+
+% Abstract (Roman numerals)
+\pagenumbering{roman}
+\input{chapters/01-abstract}
+\cleardoublepage
+
+% Table of Contents
+\tableofcontents
+\cleardoublepage
+
+% List of Figures
+\listoffigures
+\cleardoublepage
+
+% List of Tables
+\listoftables
+\cleardoublepage
+
+% Main content (Arabic numerals)
+\pagenumbering{arabic}
+
+% Chapter 1: Introduction
+\input{chapters/02-introduction}
+
+% Chapter 2: Project Charter
+\input{chapters/03-project-charter}
+
+% Chapter 3: Project Constraints
+\input{chapters/04-constraints}
+
+% Chapter 4: Project Phases
+\input{chapters/05-project-phases}
+
+% Chapter 5: Work Breakdown Structure
+\input{chapters/06-wbs}
+
+% Chapter 6: Gantt Chart
+\input{chapters/07-gantt-chart}
+
+% Chapter 7: AON and Critical Path
+\input{chapters/08-aon-critical-path}
+
+% Chapter 8: PERT Analysis
+\input{chapters/09-pert-analysis}
+
+% Chapter 9: NPV Analysis
+\input{chapters/10-npv-analysis}
+
+% Chapter 10: Cash Flow
+\input{chapters/11-cash-flow}
+
+% Chapter 11: Payback Period and ROI
+\input{chapters/12-payback-roi}
+
+% Chapter 12: RACI Chart
+\input{chapters/13-raci-chart}
+
+% Chapter 13: Risk Analysis
+\input{chapters/14-risk-analysis}
+
+% Chapter 14: Schedule Analysis
+\input{chapters/15-schedule-analysis}
+
+% Chapter 15: Cost Estimation
+\input{chapters/16-cost-estimation}
+
+% References
+\cleardoublepage
+\printbibliography[heading=bibintoc,title={References}]
+
+\end{document}

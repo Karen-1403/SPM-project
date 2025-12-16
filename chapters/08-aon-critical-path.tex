@@ -1,0 +1,185 @@
+% ============================================================================
+% CHAPTER 7: AON AND CRITICAL PATH
+% ============================================================================
+
+\chapter{AON Network and Critical Path Analysis}
+
+This chapter presents the Activity-on-Node (AON) network diagram for the project, identifies resource assignments for each activity, determines the critical path(s), and calculates the total project duration.
+
+% ============================================================================
+\section{AON Network Diagram}
+
+The Activity-on-Node network diagram represents project activities as nodes (boxes) with dependencies shown as arrows. This visual representation helps identify the sequence of work and logical relationships between activities.
+
+\begin{figure}[h]
+\centering
+% Insert AON diagram here (export from MS-Visio as PDF for vector quality)
+\fbox{\parbox{\textwidth}{\centering
+    \vspace{5cm}
+    \textit{[Insert AON Network Diagram from MS-Visio here]}\\
+    \textit{Export as PDF or EPS format to maintain vector quality}\\
+    \textit{Each node should show: Activity ID, Activity Name, Duration, ES, EF, LS, LF}\\
+    \textit{Highlight critical path activities in red or bold}
+    \vspace{5cm}
+}}
+% \includegraphics[width=\textwidth]{aon-diagram.pdf}
+\caption{Activity-on-Node Network Diagram}
+\label{fig:aon-diagram}
+\end{figure}
+
+% ============================================================================
+\section{Activity List with Resource Assignments}
+
+The following table lists all project activities with their durations and assigned resources:
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llcp{5cm}@{}}
+\toprule
+\textbf{ID} & \textbf{Activity} & \textbf{Duration} & \textbf{Resources Assigned} \\ \midrule
+A & Project Charter Development & 1 week & Project Manager \\
+B & Stakeholder Analysis & 1 week & Project Manager, BA \\
+C & WBS Creation & 1 week & Project Manager \\
+D & Risk Planning & 1 week & Project Manager, Team Leads \\
+E & Requirements Gathering & 2 weeks & Business Analyst (2), Registrar Staff \\
+F & Requirements Documentation & 1 week & Business Analyst, Technical Writer \\
+G & Architecture Design & 2 weeks & Solution Architect, Tech Lead \\
+H & Database Design & 1.5 weeks & Database Administrator, Architect \\
+I & UI/UX Design & 2 weeks & UI/UX Designer (2) \\
+J & Backend Development & 6 weeks & Backend Developer (3), DBA \\
+K & Frontend Development & 5 weeks & Frontend Developer (2), UI Designer \\
+L & Integration Development & 2 weeks & Integration Specialist, Backend Dev \\
+M & Unit Testing & 2 weeks & All Developers, QA Lead \\
+N & Integration Testing & 2 weeks & QA Engineer (2), Dev Support \\
+O & System Testing & 1.5 weeks & QA Engineer (3) \\
+P & Performance Testing & 1 week & QA Engineer, DevOps Engineer \\
+Q & Security Testing & 1 week & Security Specialist, QA \\
+R & UAT Preparation & 0.5 weeks & Project Manager, QA, BA \\
+S & UAT Execution & 1 week & Registrar Staff, Students, BA \\
+T & Deployment Planning & 1 week & DevOps Engineer, Project Manager \\
+U & Production Setup & 1 week & DevOps Engineer, DBA, SysAdmin \\
+V & Application Deployment & 0.5 weeks & DevOps Engineer \\
+W & Training Material Prep & 1.5 weeks & Technical Writer, BA \\
+X & Staff Training & 1 week & Trainer, Project Manager \\
+Y & Documentation & 2 weeks & Technical Writer \\
+Z & Project Closure & 1 week & Project Manager, All Leads \\ \bottomrule
+\end{tabular}
+\caption{Activity List with Resource Assignments}
+\label{tab:activities-resources}
+\end{table}
+
+% ============================================================================
+\section{Activity Dependencies}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Activity ID} & \textbf{Activity Name} & \textbf{Predecessors} \\ \midrule
+A & Project Charter Development & - \\
+B & Stakeholder Analysis & A \\
+C & WBS Creation & A \\
+D & Risk Planning & B, C \\
+E & Requirements Gathering & D \\
+F & Requirements Documentation & E \\
+G & Architecture Design & F \\
+H & Database Design & F \\
+I & UI/UX Design & F \\
+J & Backend Development & G, H \\
+K & Frontend Development & I \\
+L & Integration Development & J \\
+M & Unit Testing & J, K \\
+N & Integration Testing & L, M \\
+O & System Testing & N \\
+P & Performance Testing & O \\
+Q & Security Testing & O \\
+R & UAT Preparation & P, Q \\
+S & UAT Execution & R \\
+T & Deployment Planning & S \\
+U & Production Setup & T \\
+V & Application Deployment & U \\
+W & Training Material Prep & F \\
+X & Staff Training & V, W \\
+Y & Documentation & S \\
+Z & Project Closure & X, Y \\ \bottomrule
+\end{tabular}
+\caption{Activity Dependencies}
+\label{tab:dependencies}
+\end{table}
+
+% ============================================================================
+\section{Critical Path Identification}
+
+The critical path is the longest sequence of activities through the network, determining the minimum project duration. Activities on the critical path have zero total float.
+
+\subsection{Critical Path}
+Based on forward and backward pass calculations (detailed in Chapter 15), the critical path is:
+
+\textbf{A → B → D → E → F → G → J → L → M → N → O → P → R → S → T → U → V → X → Z}
+
+\subsection{Critical Path Activities}
+\begin{itemize}
+    \item A: Project Charter Development
+    \item B: Stakeholder Analysis
+    \item D: Risk Planning
+    \item E: Requirements Gathering
+    \item F: Requirements Documentation
+    \item G: Architecture Design
+    \item J: Backend Development
+    \item L: Integration Development
+    \item M: Unit Testing
+    \item N: Integration Testing
+    \item O: System Testing
+    \item P: Performance Testing
+    \item R: UAT Preparation
+    \item S: UAT Execution
+    \item T: Deployment Planning
+    \item U: Production Setup
+    \item V: Application Deployment
+    \item X: Staff Training
+    \item Z: Project Closure
+\end{itemize}
+
+% ============================================================================
+\section{Total Project Duration}
+
+\textbf{Total Project Duration: 30 weeks (approximately 7 months)}
+
+This duration is calculated from the critical path and represents the minimum time required to complete the project given the defined activities, durations, and dependencies.
+
+\subsection{Duration Breakdown by Phase}
+\begin{itemize}
+    \item Initiation \& Planning: 4 weeks
+    \item Requirements: 3 weeks
+    \item Design: 4 weeks
+    \item Development: 10 weeks
+    \item Testing: 5 weeks
+    \item Deployment: 4 weeks
+\end{itemize}
+
+% ============================================================================
+\section{Project Management Implications}
+
+\subsection{Critical Path Management}
+\begin{itemize}
+    \item Any delay in critical path activities directly delays project completion
+    \item Critical activities require closest monitoring and priority resource allocation
+    \item Fast-tracking or crashing options should focus on critical path activities
+    \item Risk mitigation efforts should prioritize critical path activities
+\end{itemize}
+
+\subsection{Non-Critical Activities}
+Activities not on the critical path have float (slack) and offer some scheduling flexibility:
+\begin{itemize}
+    \item C: WBS Creation (1 week float)
+    \item H: Database Design (parallel with G, some float)
+    \item I: UI/UX Design (can start parallel with H)
+    \item K: Frontend Development (some float relative to backend)
+    \item Q: Security Testing (parallel with P)
+    \item W: Training Material Prep (significant float)
+    \item Y: Documentation (some float)
+\end{itemize}
+
+\subsection{Resource Optimization}
+Resources assigned to non-critical activities can potentially support critical path work when delays occur, providing some project flexibility.
